@@ -1,0 +1,34 @@
+#+TITLE: Progresión — Body By Rings
+#+FILETAGS: :rings:fitness:body-by-rings:
+
+* Acumulación (accumulation)
+- Objetivo: máximo reps con buena forma y tempo en un tiempo dado.
+- Batir total de reps de la sesión anterior.
+- Parar 2-3 reps antes del fallo en compuestos.
+- Ejemplo: Handstand push-up sem1=25 reps, sem2=28, sem3=28, sem4=33.
+- Colgados: acumular tiempo total (2:00 -> 3:00), objetivo menos sets para mismo tiempo.
+
+* Escalera factorial (!Down)
+- Rest-pause descendente: 6! = 6+5+4+3+2+1 = 21 reps.
+- Útil para acumular volumen en poco tiempo.
+
+* Progresión por semanas (ejemplo)
+- Sem1: 3x4
+- Sem2: 3x5
+- Sem3: 4x4
+- Sem4: 4x5
+- Sem5: 5x5
+
+* Cuando es muy difícil
+- Reducir intensidad (anillas más altas / postura más fácil).
+- Tempo más rápido (20X0).
+- Más sets con menos reps manteniendo volumen total.
+
+* Meseta
+- Rest-pause: micro-descansos 10-15s para completar reps objetivo.
+- Añadir peso (dip belt) si las progresiones corporales son fáciles.
+- Aumentar tiempo bajo tensión (50X1).
+
+* Medición
+- Peso corporal (mañana, ayunas), circunferencias flexionadas cada 4 semanas, fotos, grasa corporal.
+- Objetivo ganancia: ~0.5-1 kg/mes.

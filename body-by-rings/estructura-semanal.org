@@ -1,0 +1,44 @@
+#+TITLE: Estructura semanal — Body By Rings
+#+FILETAGS: :rings:fitness:body-by-rings:
+
+* Split
+- Push/Pull upper body. 4 sesiones upper/semana (óptimo recuperación/progresión).
+- Piernas: 1x/semana (recomendado) o 2x; máximo 3. No priorizar sobre upper.
+
+* Semana sin piernas
+| Día | Sesión |
+|-----+--------|
+| Lun | Pull 1 |
+| Mar | Descanso |
+| Mié | Push 1 |
+| Jue | Descanso |
+| Vie | Pull 2 |
+| Sáb | Push 2 |
+| Dom | Descanso |
+
+* Semana con piernas 1x (recomendado)
+| Día | Sesión |
+|-----+--------|
+| Lun | Pull 1 |
+| Mar | Piernas |
+| Mié | Push 1 |
+| Jue | Descanso |
+| Vie | Pull 2 |
+| Sáb | Push 2 |
+| Dom | Descanso |
+
+* Semana con piernas 2x
+| Día | Sesión |
+|-----+--------|
+| Lun | Pull 1 |
+| Mar | Piernas |
+| Mié | Push 1 |
+| Jue | Descanso |
+| Vie | Pull 2 |
+| Sáb | Push 2 |
+| Dom | Piernas |
+
+* Reglas
+- No supersets: reajustar correas es tedioso; straight sets.
+- No añadir ejercicios upper extra ni HIIT post-entreno.
+- Caminata diaria 20-60 min. Dormir bien, hidratación.

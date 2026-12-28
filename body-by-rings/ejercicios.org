@@ -1,0 +1,95 @@
+#+TITLE: Ejercicios y progresiones — Body By Rings
+#+FILETAGS: :rings:fitness:body-by-rings:
+
+* Tirón (Pull)
+
+** Dominada/Chin-up (vertical)
+- Principal. Trabaja espalda alta/media, bíceps, antebrazos.
+- Progresiones:
+  - L1: Pull-up / Chin-up
+  - L2: L-sit pull-up / chin-up
+  - L3: Archer pull-up / chin-up
+  - L4: L-sit archer pull-up / chin-up
+
+** Remo en anillas (horizontal)
+- Remo controlado, pausa arriba para contracción máxima.
+- Progresiones:
+  - L1: Ring row estándar
+  - L2: Archer row
+  - L3: L-row
+  - L4: Single arm row
+
+** Face pull
+- Aislamiento de hombro posterior. Postura, estética, salud del hombro.
+
+** Pelican curl (excéntrica)
+- Aislamiento de bíceps, tensión en la porción excéntrica. Control máximo.
+
+** Bíceps curl en anillas
+- Flexión de codo únicamente; ajustar intensidad acercando/alejando del anclaje.
+
+** Colgado (Two arm hang / One arm hang)
+- Antebrazos y agarre. Acumular tiempo total.
+
+* Empuje (Push)
+
+** Dip en anillas (principal de pecho)
+- Progresiones:
+  - L1: Ring dip
+  - L2: Bulgarian dip
+
+** Hombro: pike/handstand push-up
+- Principal de hombro. Objetivo: handstand push-up contra pared o libre.
+- Progresiones:
+  - L1: Pike push-up
+  - L2: Elevated pike push-up
+  - L3: Handstand push-up negativas contra pared
+  - L4: Full handstand push-up (pared o libre)
+
+** Push-up en anillas
+- Transición para quien ya hace +20 push-ups. Pump de pecho.
+- Progresiones:
+  - L1: Standard push-up
+  - L2: Archer push-up
+  - L3: Feet elevated archer push-up
+
+** Tríceps dip (aislamiento tríceps)
+- Elevar pies para aumentar dificultad.
+
+** Tríceps extension (aislamiento + prehab de codo)
+- Bajar anillas = más difícil; subir = más fácil.
+
+** Chest fly (fase 3, push 1)
+- Menos reps por set, bias de fuerza.
+
+* Variación de agarre
+- Pull/row: pronado, supinado o neutro. Mantener un agarre por ciclo de 5 semanas.
+
+* Piernas (Legs) — con anillos o pesas (sin barra)
+** Sentadilla goblet (goblet squat) — principal cuádriceps
+- Con mancuerna/kettlebell al pecho. Torso erguido.
+- Progresiones: goblet -> goblet pausa abajo -> pistol asistido con anillo.
+
+** Sentadilla búlgara en anillas (ring Bulgarian split squat)
+- Pie trasero en anilla; cuádriceps/glúteo. Sin barra.
+- Progresiones: bodyweight -> con mancuerna/kettlebell -> pie más alto.
+
+** Hip thrust con mancuerna/kettlebell
+- Hombros en banco/silla, peso en cadera. Pausa arriba 1-2s.
+- Progresiones: glute bridge -> hip thrust -> single leg -> más peso.
+
+** Curl de isquiotibiales en anillas (ring hamstring curl)
+- Talones en anillas, puente de glúteo + flexión de rodilla. Prehab isquios.
+- Progresiones: puente -> curl parcial -> curl completo -> single leg.
+
+** Zancadas (lunges) con mancuerna/kettlebell
+- Reversas o caminando; control de rodilla sobre pie.
+
+** Step-up con mancuerna/kettlebell
+- Subida a banco/caja; empuje con talón. Unilateral.
+
+** Elevación de gemelos (calf raise)
+- Con mancuerna o bodyweight en escalón; recto y flexionado; pausa arriba 1s.
+
+** Sentadilla sumo / cossack
+- Movilidad de cadera + aductores; con o sin peso.

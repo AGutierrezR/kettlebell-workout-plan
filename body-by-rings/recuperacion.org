@@ -1,0 +1,19 @@
+#+TITLE: Recuperación, nutrición y medición — Body By Rings
+#+FILETAGS: :rings:fitness:body-by-rings:
+
+* Recuperación
+- Descanso 90s (fase 1-2) / 2-3 min (fase 3).
+- Sueño: oscuridad, sin pantallas 1h antes, evitar cafeína 6-8h antes.
+- Hidratación: orina amarillo claro.
+- Deload cada 5 semanas (ver fases.org).
+
+* Nutrición
+- Superávit calórico para ganar músculo; déficit para perder grasa.
+- ~1 g proteína por libra de peso objetivo.
+- Ganancia gradual 0.5-1 kg/mes para no perjudicar fuerza relativa.
+- Comida cercana a la naturaleza.
+
+* Medición
+- Peso diario, promedio semanal.
+- Circunferencias + fotos cada 4 semanas.
+- Body fat (DEXA) opcional.

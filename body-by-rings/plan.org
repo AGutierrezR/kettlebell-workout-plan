@@ -1,0 +1,161 @@
+#+TITLE: Plan Body By Rings — Rutina completa
+#+AUTHOR: Personal
+#+FILETAGS: :rings:fitness:body-by-rings:
+#+STARTUP: overview
+#+LANGUAGE: es
+
+* Cómo usar
+- Fase 1 (sem 1-5) -> descarga (sem 6) -> Fase 2 (sem 7-11) -> descarga (sem 12) -> Fase 3 (sem 13-17) -> descarga (sem 18).
+- 4 sesiones upper/semana: Pull 1, Push 1, Pull 2, Push 2. Piernas 1x aparte.
+- Calentamiento 10-15 min + L-sit/handstand 5-10 min antes.
+- Tempo formato 30X1 etc. Descanso según tabla.
+- Acumulación: batir total de reps de la sesión anterior.
+
+* Semana tipo
+| Día | Sesión |
+|-----+--------|
+| Lun | Pull 1 |
+| Mar | Piernas (opcional) |
+| Mié | Push 1 |
+| Jue | Descanso |
+| Vie | Pull 2 |
+| Sáb | Push 2 |
+| Dom | Descanso |
+
+* Fase 1
+** Push 1
+| Ejercicio        | Intensidad  | Series |    Reps | Tempo | Descanso |
+|------------------+-------------+--------+---------+-------+----------|
+| Ring Dip         | Elbows in   |    3-4 |     6-8 | 30X1  |     1:30 |
+| Archer Pushup    | Alternating |    3-4 | 4-6 L&R | 20X0  |     1:30 |
+| Chest Fly        | -           |      3 |    8-11 | 30X0  |     1:30 |
+| Tricep Dip       | -           |      3 |    6-10 | 20X0  |     1:30 |
+| Tricep Extension | -           |      3 |    8-10 | 30X1  |     1:30 |
+
+** Pull 1
+| Ejercicio      | Intensidad           | Series |  Reps | Tempo |  Descanso |
+|----------------+----------------------+--------+-------+-------+-----------|
+| Chinup         | Regular/Tuck L/L-Sit |    3-5 |   6-8 | 30X2  | 2:00-3:00 |
+| Bodyweight Row | Two arms             |    3-4 | 10-15 | 20X1  |      1:30 |
+| Pelican Curl   | -                    |      3 |   5-8 | 30X0  |      1:30 |
+| Face Pull      | -                    |      3 |  8-10 | 30X0  |      1:30 |
+| Ring Rollout   | -                    |      3 |  8-10 | 40X0  |      1:30 |
+
+** Push 2
+| Ejercicio        | Intensidad    | Series | Reps | Tempo  | Descanso |
+|------------------+---------------+--------+------+--------+----------|
+| Ring Dip         | Elbows in     |    3-4 |  6-8 | 30X1   |     1:30 |
+| Shoulder Pushup  | Feet on Floor |    3-4 |  4-8 | 30X1   |     1:30 |
+| Bulgarian Pushup | -             |    3-4 | 6-10 | 20X0   |     1:30 |
+| Shoulder Shrug   | Back to wall  |    3-4 | 8-12 | 2s iso |     1:30 |
+| Tricep Dip       | -             |      3 | 6-10 | 20X0   |     1:30 |
+
+** Pull 2
+| Ejercicio             | Intensidad | Series | Reps    | Tempo | Descanso |
+|-----------------------+------------+--------+---------+-------+----------|
+| Mantle Chinup         | -          |    3-5 | 4-6 L&R | 30X2  |     1:30 |
+| Archer Bodyweight Row | -          |    3-4 | 4-8 L&R | 20X0  |     1:30 |
+| Face Pull             | -          |      3 | 8-10    | 20X0  |     1:30 |
+| Bodyweight Bicep Curl | -          |    3-4 | 8-10    | 30X1  |     1:30 |
+
+* Fase 1 — Descarga (sets reducidos a 1-2, reps iguales)
+Igual ejercicios, series 1-2.
+
+* Fase 2
+** Push 1
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Ring Dip | Elbows in | 3-4 | 8-10 | 30X1 | 1:30 |
+| Archer Pushup | Alternating | 3-4 | 6-8 L&R | 20X0 | 1:30 |
+| Chest Fly | - | 3 | 8-12 | 30X0 | 1:30 |
+| Tricep Dip | - | 3 | 8-15 | 30X0 | 1:30 |
+| Tricep Extension | - | 3-4 | 8-12 | 30X1 | 1:30 |
+| Diamond Pushup | Feet Elevated | 1 | 8-15 !Down | 30X1 | self |
+
+** Pull 1
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Wide Pullup | Tuck L | 3-4 | 6-12 | 30X0 | 2:00-3:00 |
+| Archer Bodyweight Row | - | 3-4 | 6-8 L&R | 20X0 | 1:30 |
+| Pelican Curl | - | 3 | 6-10 | 30X0 | 1:30 |
+| Rear Delt Fly | - | 3 | 8-12 | 30X0 | 1:30 |
+| Ring Rollout | - | 3 | 10-12 | 40X0 | 1:30 |
+
+** Push 2
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Ring Dip | Bulgarian | 3-4 | 5-8 | 30X1 | 1:30 |
+| Shoulder Pushup | Feet elevated | 3-4 | 6-10 | 40X1 | 1:30 |
+| Bulgarian Pushup | - | 3-4 | 8-10 | 30X1 | 1:30 |
+| Shoulder Tap | Chest to wall | 3-4 | 30-45s | - | 1:30 |
+| Tricep Dip | - | 3-4 | 6-10 | 20X0 | 1:30 |
+
+** Pull 2
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Archer Chinup | Alternating | 4-6 | 3-5 L&R | 30X0 | 1:30 |
+| Single Arm Row | - | 3-4 | 4-8 L&R | 30X0 | 1:30 |
+| Face Pull | - | 3-4 | 8-12 | 20X0 | 1:30 |
+| Bodyweight Bicep Curl | - | 3-4 | 8-12 | 30X1 | 1:30 |
+| Two Arm Hang | - | self | 2:00-4:00 acum | - | self |
+
+* Fase 2 — Descarga
+Series 1-2 (o 1-3 en Archer Chinup), reps iguales.
+
+* Fase 3
+** Push 1
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Handstand Pushup | Chest to wall | 20 min | acumulación | 30X1 | self |
+| Ring Dip | Bulgarian | 3-5 | 5-8 | 30X1 | 2:00 |
+| Archer Pushup | Same Side | 3-5 | 6-8 L&R | 30X1 | 2:00 |
+| Chest Fly | - | 4-5 | 6-8 | 30X0 | 2:00 |
+| Tricep Extension | - | 5-6 | 5-6 | 30X1 | 2:00 |
+| Tricep Dip | - | 3-4 | 8-12 | 30X0 | 2:00 |
+
+** Pull 1
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Wide Pullup | L-Sit | 3-5 | 5-8 | 30X0 | 2:00-3:00 |
+| L-Row | - | 3-5 | 3-8 | 30X0 | 2:00 |
+| Pelican Curl | - | 3-4 | 6-10 | 40X0 | 2:00 |
+| Rear Delt Fly | - | 3-4 | 8-15 | 30X0 | 2:00 |
+| Ring Rollout | - | 3 | 10-15 | 40X1 | 2:00 |
+
+** Push 2
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Ring Dip | Elbows in | 3-5 | 8-12 | 30X1 | 2:00 |
+| Shoulder Pushup | Feet Elevated | 3-5 | 6-10 | 30X1 | 2:00 |
+| Bulgarian Pushup | - | 3-5 | 10-15 | 30X1 | 2:00 |
+| Waist Tap | Chest to wall | 3-5 | 30-45s | - | 2:00 |
+| Tricep Dip | - | 3-4 | 10-12 | 30X1 | 2:00 |
+| Diamond Pushup | Feet Elevated | 2 | 8-12 !Down | 30X1 | self |
+
+** Pull 2
+| Ejercicio | Intensidad | Series | Reps | Tempo | Descanso |
+|-----------+------------+--------+------+-------+----------|
+| Archer Chinup | Same side | 3-5 | 4-8 L&R | 30X1 | 1:30 |
+| Single Arm Row | - | 3-5 | 6-10 L&R | 30X0 | 2:00 |
+| Face Pull | - | 3-4 | 8-12 | 20X0 | 2:00 |
+| Pelican Curl Negative | - | 3 | 3-4 (6-8s) | - | 2:00 |
+| Bodyweight Bicep Curl | - | 3-4 | 6-10 | 30X1 | 2:00 |
+| One Arm Hang | - | self | 2:00-4:00 acum | - | self |
+
+* Fase 3 — Descarga
+Series reducidas (1-3), reps iguales; Handstand 10 min; One Arm Hang 1:00-2:00 min.
+
+* Sesión Piernas (1x/semana; opcional 2x)
+** Fase 1
+| Ejercicio                    | Series |      Reps | Tempo | Descanso |
+|------------------------------+--------+-----------+-------+----------|
+| Goblet Squat                 |    3-4 |      8-12 | 30X1  | 90s      |
+| Ring Bulgarian Split Squat   |    3-4 |  8-12 L&R | 30X1  | 90s      |
+| Hip Thrust (mancuerna/KB)    |    3-4 |     10-15 | 20X1  | 90s      |
+| Ring Hamstring Curl          |      3 |      6-10 | 40X0  | 90s      |
+| Reverse Lunge (mancuerna/KB) |      3 | 10-12 L&R | 20X0  | 60s      |
+| Step-up (mancuerna/KB)       |      3 |  8-10 L&R | 20X0  | 60s      |
+| Calf Raise                   |      3 |     15-20 | 20X1  | 60s      |
+
+** Fase 2-3
+- Mismos ejercicios; progresar a L2/L3, añadir peso (mancuerna/KB/mochila), reps bajas en fase 3 (6-8) con más sets/descanso 2 min. Deload igual que upper.

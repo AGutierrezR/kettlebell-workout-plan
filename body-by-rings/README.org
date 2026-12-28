@@ -1,0 +1,22 @@
+#+TITLE: Body By Rings (BBR) — Programa de anillos
+#+AUTHOR: Daniel Vadnal (FitnessFAQs) — resumen personal
+#+FILETAGS: :rings:fitness:body-by-rings:
+#+STARTUP: overview
+#+LANGUAGE: es
+
+* Índice
+- [[file:plan.org][Plan completo (rutina)]]
+- [[file:ejercicios.org][Ejercicios y progresiones]]
+- [[file:calentamiento.org][Calentamiento]]
+- [[file:estructura-semanal.org][Estructura semanal (push/pull)]]
+- [[file:fases.org][Fases 1-3, series/reps y descarga]]
+- [[file:progresion.org][Progresión (acumulación, !Down, meseta)]]
+- [[file:recuperacion.org][Recuperación, nutrición y medición]]
+
+* Resumen
+- Programa de hipertrofia con anillos de gimnasia (upper body), 18 semanas mín.
+- Split push/pull, 4 sesiones upper/semana (2 pull + 2 push). Piernas 1-2x/semana aparte.
+- 3 fases x 5 semanas + 1 semana descarga. Repetir fase si sigue progresando.
+- Tempo típico 30X1 (excéntrica 3s, concéntrica explosiva, squeeze 1s).
+- Descanso: Fase 1-2 = 90s; Fase 3 = 2-3 min.
+- Equipo: anillos de madera 28mm con correas numeradas, magnesio, timer de intervalos.
